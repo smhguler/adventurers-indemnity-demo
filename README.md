@@ -9,8 +9,8 @@
 ## Windows demosu
 
 - **Sürüm:** 0.34.0-demo
-- **Paket güncellemesi:** 16 Kasım 2026 — karakter ve portre güncellemesi
-- **İndirme boyutu:** yaklaşık 713 MB (RAR)
+- **Paket güncellemesi:** 1 Aralık 2026 — gazete ve doku güncellemesi
+- **İndirme boyutu:** yaklaşık 513 MB (RAR)
 - **Platform:** Windows 10 ve Windows 11
 - **Dil:** Türkçe / English
 - **Oyun motoru:** Unity
@@ -19,6 +19,10 @@
 
 [Steam’de istek listesine ekle](https://store.steampowered.com/app/5368470/Adventurers_Indemnity/)
 
+**1 Aralık paket güncellemesi**
+
+Gazete ekrana sığıyor. Windows doku sıkıştırması indirme boyutunu düşürdü.
+
 **16 Kasım paket güncellemesi:** Karakter görünümleri ve boy oranları onaylanan modellere göre yenilendi. Borin’in saç görünümü düzeltildi; sözleşme görüşmesindeki müşteri görüntüsü büyütüldü.
 
 **0.34.0 bir deneme derlemesidir, son hâli değildir.** Yeni kristal küre ve fener modelleri eklendi. Borin'in zırhı, kemeri, çizmeleri ve kollukları ile Gareth'in zırhı ve pantolonu için karaktere özel inceleme modelleri eklendi. Brevian'ın dosyası artık yırtık, kavrulmuş ve çatlak bir tören sancağıdır. Üçüncü günden itibaren bazı genel dosyalar kurallarla üretilir; kısmi ödeme de üçüncü gün açılır.
@@ -33,7 +37,7 @@ Bilinen eksikler: pencere manzarasının alt bölümünde görüntü gerilmesi g
 
 Önceki düzeltmeler de dahildir: ilk gün rehber adımı geride kaldığında mühürler kilitlenmez. Parşömen rakamları ve gazete görsellerinin hizası düzeltildi. Asanın görünen çatlaklarına tıklayarak hasarı işaretleyebilirsiniz; hasar formunun altındaki tutanak açıklaması kaldırıldı.
 
-Gazete ofiste okunur; fare tekerleği sayfanın tamamını kaydırır. İşler bitince masa boş kalır, mevcut poliçelere **Sözleşmelerim** üzerinden ulaşılır. **F10** arayüzü gizler veya geri getirir; **Esc** görüntü alma modundan çıkar.
+Gazete ofiste ekrana sığacak şekilde açılır. Kapat düğmesine kaydırmadan ulaşabilirsiniz. İşler bitince masa boş kalır, mevcut poliçelere **Sözleşmelerim** üzerinden ulaşılır. **F10** arayüzü gizler veya geri getirir; **Esc** görüntü alma modundan çıkar.
 
 Bekleyen yeni sözleşmeler masada kapalı parşömen olarak görünür. Parşömene tıklayarak görüşmeyi açabilirsiniz. Karakterlerin zemine düşen gölgeleri için kapıdaki mevcut ışığın konumu ve yönü düzeltildi.
 
@@ -72,9 +76,13 @@ Demo test, değerlendirme, inceleme ve basın kullanımı için sunulur. Gelir e
 
 Play a ten-day demo in Turkish or English: negotiate contracts, inspect damaged equipment and decide which claims to pay.
 
+**1 December package update**
+
+The newspaper now fits the screen. Windows texture compression reduces the download size.
+
 **16 November package update:** Character appearances and proportions now use the reviewed models. Borin’s hair rendering is corrected, and customers appear larger in contract negotiations.
 
-**Version 0.34.0 is a test build, not the final version.** It adds new crystal orb and lantern models, and character-specific inspection models for Borin's armour, belt, boots and bracers and Gareth's armour and trousers. Brevian's claim is now a torn, scorched and cracked ceremonial banner. From day three some generic claims are generated from rules, and partial payment unlocks on day three. Download size: approximately 713 MB (RAR).
+**Version 0.34.0 is a test build, not the final version.** It adds new crystal orb and lantern models, and character-specific inspection models for Borin's armour, belt, boots and bracers and Gareth's armour and trousers. Brevian's claim is now a torn, scorched and cracked ceremonial banner. From day three some generic claims are generated from rules, and partial payment unlocks on day three. Download size: approximately 513 MB (RAR).
 
 The 26 October package includes the updated office scene, new desk and room materials, window views and current item-inspection placement. It retains the ten-day demo, Turkish / English interface and four selectable music tracks.
 
@@ -86,7 +94,7 @@ Also includes the restored animated doorway portal, with customer arrivals and d
 
 Also includes the fixes for first-day decision stamps when guidance progress lags behind, overlapping parchment numerals, newspaper image alignment and staff crack selection. The report footer has been removed from claim forms.
 
-Read the newspaper over the live office and scroll the entire page with the mouse wheel. Finished jobs leave an empty desk; **My Contracts** keeps existing policies accessible. **F10** hides or restores the UI for screenshots; **Esc** exits screenshot mode.
+The newspaper opens over the live office and fits the screen. The close button is visible without scrolling. Finished jobs leave an empty desk; **My Contracts** keeps existing policies accessible. **F10** hides or restores the UI for screenshots; **Esc** exits screenshot mode.
 
 Waiting new contracts appear as closed scrolls on the desk. Click a scroll to open its negotiation. The existing doorway light was repositioned and aimed to cast character shadows onto the floor.
 
