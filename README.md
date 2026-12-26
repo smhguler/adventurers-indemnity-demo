@@ -9,8 +9,8 @@
 ## Windows demosu
 
 - **Sürüm:** 0.34.0-demo
-- **Paket güncellemesi:** 21 Aralık 2026 — pazar inceleme masası, yeni vakalar ve Tusvaren introsu
-- **İndirme boyutu:** yaklaşık 506 MB (RAR)
+- **Paket güncellemesi:** 26 Aralık 2026 — pazar yerleşimi, sade ana menü ve İngilizce yürüyüş ipuçları
+- **İndirme boyutu:** yaklaşık 504 MB (RAR)
 - **Platform:** Windows 10 ve Windows 11
 - **Dil:** Türkçe / English
 - **Oyun motoru:** Unity
@@ -18,6 +18,10 @@
 [En güncel Windows demosunu indir](https://github.com/smhguler/adventurers-indemnity-demo/releases/latest/download/Adventurers_Indemnity_Windows_Demo.rar)
 
 [Steam’de istek listesine ekle](https://store.steampowered.com/app/5368470/Adventurers_Indemnity/)
+
+**26 Aralık paket güncellemesi**
+
+Pazardaki ayrı inceleme masası kaldırıldı. Alışveriş tezgahta, hasarlı eşya inceleme ofiste yapılıyor. Windows ikonu şeffaf zeminli, Tusvaren Games introsu 1440p ve ana menü sadeleştirildi. İngilizce oyunda yürüyüş ipuçları İngilizce görünüyor.
 
 **21 Aralık paket güncellemesi**
 
@@ -83,6 +87,10 @@ Demo test, değerlendirme, inceleme ve basın kullanımı için sunulur. Gelir e
 **Adventurer's Indemnity** is a darkly comic insurance management game set in a fantasy kingdom. Review adventurers' claims, investigate the evidence, and decide whether to pay or deny each case. Your decisions affect the company's finances, its reputation, and the adventurers' fates.
 
 Play a ten-day demo in Turkish or English: negotiate contracts, inspect damaged equipment and decide which claims to pay.
+
+**26 December package update**
+
+The separate inspection table was removed from the market. Trade at the counter and inspect damaged equipment at the office research desk. This build includes a simplified main menu, a transparent Windows icon, a 1440p Tusvaren Games intro and English walking controls.
 
 **21 December package update**
 
